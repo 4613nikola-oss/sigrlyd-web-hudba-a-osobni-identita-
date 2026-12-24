@@ -282,6 +282,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;bac
   .trk{grid-template-columns:34px minmax(0,1fr)}.trk .chip{grid-column:2}
 }
 
+.vid{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0e0c14;max-width:420px;width:100%;margin:0 auto}.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;object-fit:contain}
 /* fotky */
 .scene{aspect-ratio:3/4;align-items:stretch}
 .scene .ring{display:none}
@@ -454,6 +455,7 @@ h1{text-shadow:0 -2px 0 rgba(0,0,0,.85),0 -3px 2px rgba(0,0,0,.4),0 2px 0 rgba(2
     <a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#shield"/></svg><span>Sigrlýð</span></a>
     <a class="l" href="#pribeh">Příběh</a>
     <a class="l" href="#pisne">Písně</a>
+    <a class="l" href="#videoklip">Videoklip</a>
     <a class="l" href="#znak">Znak</a>
     <a class="l" href="#kontakt">Kontakt</a>
   </div>
@@ -729,6 +731,13 @@ h1{text-shadow:0 -2px 0 rgba(0,0,0,.85),0 -3px 2px rgba(0,0,0,.4),0 2px 0 rgba(2
   </section>
 
   <div class="fogband" aria-hidden="true"></div>
+
+  <section class="sec" id="videoklip">
+    <p class="kick">Videoklip</p>
+    <h2>Zůstanu divoká</h2>
+    <p class="sec-intro">Videoklip k písni Zůstanu divoká (Ólm ok frjáls).</p>
+    <div class="vid"><video controls preload="metadata" playsinline poster="./img/video-poster.jpg" src="./video/zustanu-divoka.mp4"></video></div>
+  </section>
 
   <section class="sec" id="znak">
     <div>

@@ -19,6 +19,7 @@ pnpm preview    # ukázka sestaveného webu
 - `index.html` celý web (texty, styly, skripty, přehrávač)
 - `public/img/` fotky a textury (runy, kámen, mlha)
 - `public/audio/` písně (MP3)
+- `public/video/` videoklip (MP4)
 
 ## Přidání nové písně
 1. Nahraj MP3 do `public/audio/`.
